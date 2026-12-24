@@ -1,0 +1,127 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-only"
+publish = false
+
+[workspace.dependencies]
+ams-boot2 = { path = "crates/ams-boot2" }
+ams-cal = { path = "crates/ams-cal" }
+ams-capsrv = { path = "crates/ams-capsrv" }
+ams-cfg = { path = "crates/ams-cfg" }
+ams-cfg-console = { path = "crates/ams-cfg-console" }
+ams-common = { path = "crates/ams-common" }
+ams-compression = { path = "crates/ams-compression" }
+ams-crypto = { path = "crates/ams-crypto" }
+ams-crypto-arm64 = { path = "crates/ams-crypto-arm64" }
+ams-crypto-vectors = { path = "crates/ams-crypto-vectors" }
+ams-cs = { path = "crates/ams-cs" }
+ams-dd = { path = "crates/ams-dd" }
+ams-dd-user = { path = "crates/ams-dd-user" }
+ams-ddsf = { path = "crates/ams-ddsf" }
+ams-diag = { path = "crates/ams-diag" }
+ams-dmnt = { path = "crates/ams-dmnt" }
+ams-emummc-api = { path = "crates/ams-emummc-api" }
+ams-erpt = { path = "crates/ams-erpt" }
+ams-err = { path = "crates/ams-err" }
+ams-exo-mock = { path = "crates/ams-exo-mock" }
+ams-fat = { path = "crates/ams-fat" }
+ams-fat-mock = { path = "crates/ams-fat-mock" }
+ams-fatal = { path = "crates/ams-fatal" }
+ams-fs = { path = "crates/ams-fs" }
+ams-fs-atmosphere = { path = "crates/ams-fs-atmosphere" }
+ams-fs-client = { path = "crates/ams-fs-client" }
+ams-fs-mock = { path = "crates/ams-fs-mock" }
+ams-fssrv = { path = "crates/ams-fssrv" }
+ams-fssrv-adapters = { path = "crates/ams-fssrv-adapters" }
+ams-fssrv-sf = { path = "crates/ams-fssrv-sf" }
+ams-fssystem = { path = "crates/ams-fssystem" }
+ams-fssystem-fs = { path = "crates/ams-fssystem-fs" }
+ams-fssystem-mock = { path = "crates/ams-fssystem-mock" }
+ams-gc = { path = "crates/ams-gc" }
+ams-gpio = { path = "crates/ams-gpio" }
+ams-hid = { path = "crates/ams-hid" }
+ams-host-socket = { path = "crates/ams-host-socket" }
+ams-htc = { path = "crates/ams-htc" }
+ams-htc-server = { path = "crates/ams-htc-server" }
+ams-htc-tenv = { path = "crates/ams-htc-tenv" }
+ams-htcfs = { path = "crates/ams-htcfs" }
+ams-htclow = { path = "crates/ams-htclow" }
+ams-htclow-mock = { path = "crates/ams-htclow-mock" }
+ams-htcs = { path = "crates/ams-htcs" }
+ams-htcs-server = { path = "crates/ams-htcs-server" }
+ams-i2c = { path = "crates/ams-i2c" }
+ams-ini = { path = "crates/ams-ini" }
+ams-jpeg = { path = "crates/ams-jpeg" }
+ams-kvdb = { path = "crates/ams-kvdb" }
+ams-ldr = { path = "crates/ams-ldr" }
+ams-lm = { path = "crates/ams-lm" }
+ams-lmem = { path = "crates/ams-lmem" }
+ams-lr = { path = "crates/ams-lr" }
+ams-mem = { path = "crates/ams-mem" }
+ams-mitm = { path = "crates/ams-mitm" }
+ams-ncm = { path = "crates/ams-ncm" }
+ams-ncm-mock = { path = "crates/ams-ncm-mock" }
+ams-ncm-types = { path = "crates/ams-ncm-types" }
+ams-nim = { path = "crates/ams-nim" }
+ams-nsd = { path = "crates/ams-nsd" }
+ams-os = { path = "crates/ams-os" }
+ams-osdbg = { path = "crates/ams-osdbg" }
+ams-patcher = { path = "crates/ams-patcher" }
+ams-pcv = { path = "crates/ams-pcv" }
+ams-pgl = { path = "crates/ams-pgl" }
+ams-pinmux = { path = "crates/ams-pinmux" }
+ams-pm = { path = "crates/ams-pm" }
+ams-powctl = { path = "crates/ams-powctl" }
+ams-psc = { path = "crates/ams-psc" }
+ams-pwm = { path = "crates/ams-pwm" }
+ams-reg = { path = "crates/ams-reg" }
+ams-results = { path = "crates/ams-results" }
+ams-ro = { path = "crates/ams-ro" }
+ams-runtime = { path = "crates/ams-runtime" }
+ams-scs = { path = "crates/ams-scs" }
+ams-sdmmc = { path = "crates/ams-sdmmc" }
+ams-settings = { path = "crates/ams-settings" }
+ams-settings-store = { path = "crates/ams-settings-store" }
+ams-sf = { path = "crates/ams-sf" }
+ams-sm = { path = "crates/ams-sm" }
+ams-sm-mock = { path = "crates/ams-sm-mock" }
+ams-smc = { path = "crates/ams-smc" }
+ams-socket = { path = "crates/ams-socket" }
+ams-spl = { path = "crates/ams-spl" }
+ams-sprofile = { path = "crates/ams-sprofile" }
+ams-svc = { path = "crates/ams-svc" }
+ams-svc-user = { path = "crates/ams-svc-user" }
+ams-tegra = { path = "crates/ams-tegra" }
+ams-time = { path = "crates/ams-time" }
+ams-tma = { path = "crates/ams-tma" }
+ams-updater = { path = "crates/ams-updater" }
+ams-usb = { path = "crates/ams-usb" }
+ams-util = { path = "crates/ams-util" }
+ams-wec = { path = "crates/ams-wec" }
+bitflags = "2"
+bytemuck = { version = "1", default-features = false, features = ["derive", "min_const_generics"] }
+nx-sf = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+nx-sys = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+
+# The tests of archives encrypt a lot. The ciphers are generic, so they are compiled with their users.
+[profile.dev.package]
+ams-crypto.opt-level = 1
+ams-fssystem.opt-level = 1
+
+[workspace.lints.rust]
+missing_debug_implementations = "warn"
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+multiple_unsafe_ops_per_block = "warn"
+undocumented_unsafe_blocks = "deny"
+missing_safety_doc = "deny"
+
+[workspace.lints.cargo]
+unused_workspace_dependencies = "allow"

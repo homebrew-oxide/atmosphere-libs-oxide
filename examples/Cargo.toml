@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = ["mitm-module", "system-module"]
+
+# The examples name the crates like a program outside of this repository. Here they use the ones next to them.
+[patch."https://github.com/homebrew-oxide/atmosphere-libs-oxide"]
+ams-fs = { path = "../crates/ams-fs" }
+ams-fs-client = { path = "../crates/ams-fs-client" }
+ams-mem = { path = "../crates/ams-mem" }
+ams-mitm = { path = "../crates/ams-mitm" }
+ams-os = { path = "../crates/ams-os" }
+ams-results = { path = "../crates/ams-results" }
+ams-runtime = { path = "../crates/ams-runtime" }
+ams-sf = { path = "../crates/ams-sf" }
+ams-sm = { path = "../crates/ams-sm" }

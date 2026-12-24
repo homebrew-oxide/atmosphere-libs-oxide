@@ -1,0 +1,19 @@
+[package]
+name = "system-module"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-only"
+publish = false
+
+[dependencies]
+ams-fs = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-fs-client = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-mem = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-os = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-results = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-runtime = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-sf = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+ams-sm = { git = "https://github.com/homebrew-oxide/atmosphere-libs-oxide" }
+
+[lints.rust]
+unsafe_code = "deny"

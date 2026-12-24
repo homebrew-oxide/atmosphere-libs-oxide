@@ -1,0 +1,16 @@
+[alias]
+# Builds the module and packs it with its permissions as `exefs.nsp`.
+pack = "run --release --target aarch64-nintendo-switch-freestanding -Zbuild-std=core,alloc -Zbuild-std-features=compiler-builtins-mem -- mitm-module.json exefs.nsp"
+
+[target.aarch64-nintendo-switch-freestanding]
+# `cargo run` calls this with the program in front of the other arguments.
+runner = ["ams-pack", "nsp"]
+# Crash reports follow the frame pointers to find the callers. The startup code can
+# read the compact format for relocations.
+rustflags = ["-Cforce-frame-pointers=yes", "-Clink-arg=--pack-dyn-relocs=relr"]
+
+# All system modules share one small part of the memory.
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
